@@ -85,9 +85,29 @@ Source: [Satyam087/notify](https://github.com/Satyam087/notify) · write-up: [Wh
 
 Elsewhere: [OilTrace](https://github.com/TrueMan08/Team_AlgoRise_OilSpill_detection) (the detector, service and dashboard, every training run's history committed) · [AskMyNotes](https://github.com/VKS0104/AskMyNotes-AlgoRise) (first place, Noesis Hackathon; I co-built the retrieval). The portfolio itself is a private repo; [how it works](https://satyamkumarsingh.com/site) is public.
 
+## Open source
+
+32 merged pull requests across 7 organizations since September 2026:
+
+| Organization | Merged | Highlights |
+|---|---|---|
+| NOAA / IOOS (`ERDDAP/erddap`) | 17 | JTE template migrations for converter, form, graph and WMS pages ([#666](https://github.com/ERDDAP/erddap/pull/666), [#676](https://github.com/ERDDAP/erddap/pull/676), [#689](https://github.com/ERDDAP/erddap/pull/689), [#708](https://github.com/ERDDAP/erddap/pull/708), [#721](https://github.com/ERDDAP/erddap/pull/721)); configurable no-data HTTP codes and CORS ([#606](https://github.com/ERDDAP/erddap/pull/606)) |
+| OpenELIS Global (`DIGI-UW/OpenELIS-Global-2`) | 5 | Reject invalid incoming FHIR Tasks with `statusReason` ([#5397](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5397)); timestamped Liquibase changelogs ([#4530](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4530)); analyzer audit trail ([#4421](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4421)) |
+| Apple / Swift (`swiftlang/swift-package-manager`) | 3 | Deterministic SBOMModel IDs and `SOURCE_DATE_EPOCH` ([#10802](https://github.com/swiftlang/swift-package-manager/pull/10802)); case-insensitive `.netrc` host matching ([#10862](https://github.com/swiftlang/swift-package-manager/pull/10862)); baseline workspace credentials ([#10665](https://github.com/swiftlang/swift-package-manager/pull/10665)) |
+| Kubernetes / CNCF (`kubernetes-sigs/headlamp`) | 3 | WebSocket `Authorization` precedence over cookies in proxy ([#7827](https://github.com/kubernetes-sigs/headlamp/pull/7827)); disabled button state and accessible Alert dialogs ([#7743](https://github.com/kubernetes-sigs/headlamp/pull/7743), [#7751](https://github.com/kubernetes-sigs/headlamp/pull/7751)) |
+| omegaUp (`omegaup/omegaup`) | 2 | `TablePaginator` reset guards ([#10399](https://github.com/omegaup/omegaup/pull/10399)); `Rank.vue` API type sync ([#10342](https://github.com/omegaup/omegaup/pull/10342)) |
+| Sugar Labs (`sugarlabs/musicblocks`) | 1 | Fallback generator for unsupported blocks in JS export ([#9054](https://github.com/sugarlabs/musicblocks/pull/9054)) |
+| Open Food Facts (`openfoodfacts-explorer`) | 1 | Settings copy and i18n cleanup ([#2020](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2020)) |
+
 ## Writing
 
-<!-- BLOG-POST-LIST:START -->- [What 1,346 notification jobs taught me about async delivery](https://satyamkumarsingh.com/writing/1346-notification-jobs)- [I built a RAG system for my own portfolio, then published its evaluation](https://satyamkumarsingh.com/writing/rag-for-my-own-portfolio)- [The webhook that routed every payment to the refund handler](https://satyamkumarsingh.com/writing/webhook-refund-handler)- [v0.9: Notify gets its second tenant: this site](https://satyamkumarsingh.com/contact#ledger)- [v0.8: Humraah reaches App Store and Play review](https://satyamkumarsingh.com/work/humraah)<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->
+- [What 1,346 notification jobs taught me about async delivery](https://satyamkumarsingh.com/writing/1346-notification-jobs)
+- [I built a RAG system for my own portfolio, then published its evaluation](https://satyamkumarsingh.com/writing/rag-for-my-own-portfolio)
+- [The webhook that routed every payment to the refund handler](https://satyamkumarsingh.com/writing/webhook-refund-handler)
+- [v0.9: Notify gets its second tenant: this site](https://satyamkumarsingh.com/contact#ledger)
+- [v0.8: Humraah reaches App Store and Play review](https://satyamkumarsingh.com/work/humraah)
+<!-- BLOG-POST-LIST:END -->
 
 <sub>This list updates itself from the site's RSS feed once a day (GitHub Action).</sub>
 
